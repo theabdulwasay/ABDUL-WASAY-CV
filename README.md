@@ -1,57 +1,145 @@
-# Abdul Wasay CV 📄
+# <div align="center">
 
-> Welcome to the professional resume repository for Abdul Wasay. This repo stores the latest CV in both PDF and Word formats, ready for sharing or printing.
+# 📄 Abdul Wasay — Professional CV
 
----
+### *Data Science Graduate • Software Developer • AI & Cybersecurity Enthusiast*
 
-## ✨ Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Resume-Latest-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Format-PDF%20%7C%20DOCX-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Up%20to%20Date-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge" />
+</p>
 
-This repository contains a polished resume for Abdul Wasay, ideal for job applications, networking, or professional review. The project includes:
+### **Welcome to my professional CV repository!**
 
-- `ABDUL WASAY CV.pdf` — high-quality resume in PDF format
-- `Abdul_Wasay_CV.docx` — editable Word version for updates
+This repository contains the latest version of my curriculum vitae in both **PDF** and **Microsoft Word** formats, making it easy to view, download, print, or customize for job applications.
 
----
-
-## 📁 Files Included
-
-| File | Description |
-| --- | --- |
-| `ABDUL WASAY CV.pdf` | Final formatted resume in PDF | 
-| `Abdul_Wasay_CV.docx` | Editable CV source file in Microsoft Word |
+</div>
 
 ---
 
-## 🎯 Purpose
+# ✨ Repository Overview
 
-This repository is built to:
+Whether you're a recruiter, hiring manager, or fellow developer, this repository provides quick access to my latest professional resume.
 
-- showcase a professional curriculum vitae
-- make sharing easy via Git or email
-- preserve both print-ready and editable versions
+## 📦 What's Included
 
----
-
-## 🚀 Usage
-
-1. Download the files from this repository.
-2. Open the PDF to review the final design.
-3. Open the Word document to update details or tailor the CV for a role.
+| 📄 File                 | 📝 Description                   |
+| :---------------------- | :------------------------------- |
+| **ABDUL WASAY CV.pdf**  | High-quality, print-ready resume |
+| **Abdul_Wasay_CV.docx** | Editable Microsoft Word version  |
 
 ---
 
-## 💡 Tips for future updates
+# 📂 Repository Structure
 
-- Keep your work history and skills current.
-- Update formatting as needed for a clean, modern look.
-- Save a fresh PDF after each major change.
-
----
-
-## 📬 Contact
-
-If you want to collaborate or request a revision, use the version control history or reach out directly to the owner of this repository.
+```text
+📦 Abdul-Wasay-CV
+│
+├── 📄 ABDUL WASAY CV.pdf
+├── 📝 Abdul_Wasay_CV.docx
+└── 📘 README.md
+```
 
 ---
 
-Thank you for checking out Abdul Wasay's CV repository! 🌟
+# 🎯 Purpose
+
+This repository has been created to:
+
+* 💼 Share my professional resume
+* 🚀 Simplify job applications
+* 📧 Make emailing my CV effortless
+* 🌐 Provide a central location for recruiters
+* 📄 Maintain both printable and editable versions
+* 🔄 Keep my resume updated with version control
+
+---
+
+# 🚀 Quick Start
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/USERNAME/REPOSITORY.git
+```
+
+### 2️⃣ Open the files
+
+* 📄 View the PDF for the final formatted resume.
+* 📝 Edit the DOCX version if customization is needed.
+
+### 3️⃣ Apply with confidence
+
+Use the latest version for:
+
+* Software Engineering Jobs
+* Data Science Positions
+* AI / Machine Learning Roles
+* Cybersecurity Opportunities
+* Graduate Programs
+* Internships
+
+---
+
+# 🌟 Features
+
+* ✅ Clean professional design
+* ✅ ATS-friendly formatting
+* ✅ Print-ready PDF
+* ✅ Editable Word document
+* ✅ Version controlled
+* ✅ Easy to share
+* ✅ Lightweight repository
+
+---
+
+# 📈 Future Updates
+
+This repository will be updated whenever there are changes to:
+
+* 💼 Professional Experience
+* 🎓 Education
+* 📜 Certifications
+* 🚀 Projects
+* 💻 Technical Skills
+* 🏆 Achievements
+* 🌍 Professional Links
+
+---
+
+# 💡 Best Practices
+
+To always keep your CV professional:
+
+* Update new experiences regularly
+* Add newly earned certifications
+* Refresh technical skills
+* Keep formatting modern and clean
+* Export a fresh PDF after edits
+* Review for grammar and consistency
+
+---
+
+# 📬 Contact
+
+If you'd like to discuss opportunities, collaborations, or provide feedback regarding my resume, feel free to reach out through my professional profiles or repository.
+
+---
+
+<div align="center">
+
+## ⭐ Thank You for Visiting!
+
+Thank you for taking the time to review my professional resume.
+
+If you found this repository useful, consider giving it a ⭐.
+
+### Wishing you a wonderful day! 🚀
+
+---
+
+**Made with ❤️ by Abdul Wasay**
+
+</div>
